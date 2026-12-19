@@ -1,1 +1,2 @@
 pytest
+networkx  # only used by the tests, as a reference implementation
